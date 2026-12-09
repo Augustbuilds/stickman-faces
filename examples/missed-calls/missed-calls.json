@@ -1,0 +1,23 @@
+{
+  "brand": "innocrafted codes",
+  "author": "August",
+  "flavour": "Stickman Faces",
+  "title": "Missed Calls",
+  "prompt": {
+    "format": "Vertical 1080x1920 stick-figure short, 30 fps, about 32 seconds, no voice",
+    "scene": "Late in the office, Pip buries himself in busywork while his phone keeps lighting up with calls from home and a child's drawing waits in a frame on his desk. A paper tower teeters, the calls go missed, and guilt settles in. A small round helper bot on his laptop takes over the work, the paper folds into planes, and Pip grabs his jacket and answers the next call. The others hop out after him.",
+    "cast": "Pip, the hero with the only beating heart; Barley, Zip and Urvi at their desks; Mr. Gilt in his glass cabin",
+    "drawing": "white stick figures with expressive faces on a dark, densely dressed office set with a thin ground line; faces carry the acting",
+    "palette": "near-black ink #0A0A0D, warm white #F2F0EB, grey #A7A39B, amber accents #FFB547, heart red #FF2D4B",
+    "motion": "anticipation before every move, follow-through and squash on landings, each character on their own rhythm, slow push-ins on the emotional beats",
+    "captions": "top captions in white with one amber key word: 'How many calls did work make you miss?' with 'calls' in amber, then 'Let a bot take the work.' with 'work' in amber; ending typed word by word: 'Automate the work. Not your life.' with 'life.' in amber, held for two seconds",
+    "sound": "sound-effect led (phone buzz, thuds, chimes, whooshes) over light music, mastered to -16 LUFS",
+    "avoid": [
+      "dialogue or voice-over",
+      "numbers or amounts on screen",
+      "fade to black at the end",
+      "identical synced loops",
+      "stock stretched stick poses"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schema/skill.schema.json",
+  "id": "stickman-faces",
+  "title": "Stickman Faces",
+  "status": "published",
+  "group": "Films",
+  "category": "Stickman animation",
+  "medium": "Python · Skia",
+  "description": "Vertical stick-figure shorts with an office cast whose faces carry the story. No dialogue, just timing, sound and one honest line.",
+  "aspect": [
+    720,
+    1280
+  ],
+  "cover": {
+    "example": "missed-calls",
+    "focus": "50% 45%"
+  },
+  "examples": [
+    {
+      "id": "missed-calls",
+      "note": "Pip keeps missing calls from home until a little helper bot takes over the busywork."
+    },
+    {
+      "id": "build-the-machine",
+      "note": "Every keystroke becomes a coin for the boss, until Pip follows his own coin and builds a machine of his own."
+    }
+  ]
+}

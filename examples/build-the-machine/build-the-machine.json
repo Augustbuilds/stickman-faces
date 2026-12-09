@@ -1,0 +1,23 @@
+{
+  "brand": "innocrafted codes",
+  "author": "August",
+  "flavour": "Stickman Faces",
+  "title": "Build the Machine",
+  "prompt": {
+    "format": "Vertical 1080x1920 stick-figure short, 30 fps, about 26 seconds, no voice",
+    "scene": "A lively office where every keystroke turns into a coin that rides belts and a glass tube into the boss's cabin. A big gift drops for the workers and holds only a tiny cupcake on a spring, while a geyser of coins buries the boss. The hero follows his own coin, has a wide-eyed realisation, and that night builds a tiny machine on his desk: the first attempt pops a gear and smokes, then its first coin lands in his own hand.",
+    "cast": "Pip, the hero with the only beating heart; Barley, Zip and Urvi typing; Mr. Gilt, the smug boss behind glass",
+    "drawing": "white stick figures with expressive faces on a dark office set with belts, a glass tube and a glass cabin; star eyes, jumps, realisation",
+    "palette": "near-black ink #0A0A0D, warm white #F2F0EB, grey #A7A39B, amber coins and accents #FFB547, heart red #FF2D4B",
+    "motion": "staggered typing rhythms, cheer jumps with crouch and landing squash, push in to about 2x on the realisation and the payoff",
+    "captions": "'Who gets rich from your work?' with 'work' in amber, then 'He follows his coin.' and 'That night, he starts small.'; ending typed word by word: 'Don't just feed the machine. Build your own.' with 'own.' in amber, held for two seconds",
+    "sound": "sound-effect led (typing, coins, boom, chime) over light music, mastered to -16 LUFS",
+    "avoid": [
+      "dialogue or voice-over",
+      "numbers or amounts on screen",
+      "fade to black at the end",
+      "identical synced loops",
+      "stock stretched stick poses"
+    ]
+  }
+}
