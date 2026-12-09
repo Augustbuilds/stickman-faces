@@ -1,0 +1,5 @@
+# pinned from the environment the example stories were rendered with
+skia-python==144.1
+numpy==2.5.5
+pillow==13.0.0
+# also required, not a pip package: ffmpeg (with ffprobe) on your PATH

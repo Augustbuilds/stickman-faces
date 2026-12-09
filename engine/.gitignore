@@ -1,0 +1,24 @@
+# renders and generated media
+renders/
+out/
+*.mp4
+*.mov
+*.wav
+*.m4a
+*.mp3
+# frames and QA output
+frames/
+*_frames/
+qa/
+qa_*/
+*_qa/
+# python
+__pycache__/
+*.pyc
+# virtualenvs
+venv/
+.venv/
+env/
+*venv/
+# os
+.DS_Store
