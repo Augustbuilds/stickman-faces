@@ -1,5 +1,5 @@
 {
-  "$schema": "../../schema/skill.schema.json",
+  "$schema": "https://codes.innocrafted.com/schema/skill.schema.json",
   "id": "stickman-faces",
   "title": "Stickman Faces",
   "status": "published",
@@ -18,11 +18,21 @@
   "examples": [
     {
       "id": "missed-calls",
-      "note": "Pip keeps missing calls from home until a little helper bot takes over the busywork."
+      "note": "Pip keeps missing calls from home until a little helper bot takes over the busywork.",
+      "render": {
+        "cwd": "engine",
+        "run": "python -m stickman render stories/missed_calls.py --out renders/",
+        "output": "renders/missed_calls.mp4"
+      }
     },
     {
       "id": "build-the-machine",
-      "note": "Every keystroke becomes a coin for the boss, until Pip follows his own coin and builds a machine of his own."
+      "note": "Every keystroke becomes a coin for the boss, until Pip follows his own coin and builds a machine of his own.",
+      "render": {
+        "cwd": "engine",
+        "run": "python -m stickman render stories/build_machine_v2b.py --out renders/",
+        "output": "renders/build_machine_v2b.mp4"
+      }
     }
   ]
 }

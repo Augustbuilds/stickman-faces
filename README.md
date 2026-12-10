@@ -1,10 +1,46 @@
 # Stickman Faces
 
-An [innocrafted codes](https://github.com/Augustian24/innocrafted-codes) design skill by [@Augustbuilds](https://x.com/Augustbuilds).
+A design by [innocrafted codes](https://codes.innocrafted.com) · [@Augustbuilds](https://x.com/Augustbuilds).
 
 Vertical stick-figure shorts with a recurring office cast, expressive faces and sound-led timing, rendered in Python and Skia.
 
 ![The Office Cast: Pip, Barley, Zip, Urvi and Mr. Gilt](engine/docs/cast_sheet.png)
+
+## Features
+
+- Vertical 1080 × 1920 stick-figure shorts at 30 fps, rendered from one Python file per story.
+- A recurring cast of five office characters with full sets of expressions, plus office sets by day and by night.
+- Faces carry the acting: eyes, brows and mouths that make an idea land with the sound off.
+- A top caption with one amber key word, and a word-by-word ending caption.
+- A code-synthesised sound kit, optional music, and a two-pass master to -16 LUFS.
+- A QA report and contact sheet that check loudness, the first frame and the final hold.
+
+## How it's made
+
+- **Python** with **skia-python** for drawing, NumPy and Pillow. Rendering runs in parallel across all CPU cores.
+- `stickman/engine.py` holds the canvas, palette and easing, and `stickman/cast/` the characters and props. A story is a timeline, a camera, a scene function and a few sound cues.
+- FFmpeg encodes the video, mixes the audio and masters the loudness.
+
+## Assets and licences
+
+| Part | Source | Licence |
+|---|---|---|
+| Engine, cast and stories | Original | MIT |
+| Inter and Source Serif fonts | Bundled in `engine/stickman/fonts/` | SIL OFL 1.1 (licence files included) |
+| Sound effects | Synthesised in code | MIT |
+| Music and extra sound effects | Not included. Add your own to `assets/music` and `assets/sfx` | Yours |
+
+## Controls
+
+| Command (inside `engine/`) | What it does |
+|---|---|
+| `python -m stickman render stories/missed_calls.py --preview` | Fast half-resolution check |
+| `python -m stickman render stories/missed_calls.py` | Full 1080 × 1920 video with mastered audio |
+| `... --frames 5.9 22.6 --sheet` | Stills and a contact sheet instead of a video |
+| `python -m stickman qa renders/missed_calls.mp4` | Loudness, true peak, first frame and final hold |
+| `python -m stickman cast-sheet` | The character sheet |
+
+To render any example to a video on your own machine, use [innocrafted-render](https://github.com/Augustian24/innocrafted-render): `node render.mjs ../stickman-faces --list`.
 
 ## Use the skill
 
@@ -24,7 +60,7 @@ and replace the title and scene with your idea.
 one-command audio master. You need Python 3.11+ and ffmpeg:
 
 ```bash
-cd skills/stickman-faces/engine
+cd engine
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 python -m stickman render stories/missed_calls.py --out renders/
