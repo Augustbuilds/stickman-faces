@@ -15,6 +15,12 @@ import skia
 from . import engine as E, audio as A
 from .engine import W, H, FPS
 
+# Colour: frames are full-range sRGB (rgb24). Convert explicitly to BT.709 limited-range YUV 4:2:0 and tag the stream, otherwise ffmpeg
+# uses the BT.601 matrix, writes no tags and players show the video faded / with shifted hues.
+_SETP = 'setparams=colorspace=bt709:color_primaries=bt709:color_trc=bt709:range=tv'
+COLOR_VF = ['-vf', 'scale=in_range=pc:out_range=tv:out_color_matrix=bt709:flags=accurate_rnd+full_chroma_int+bicubic,format=yuv420p,' + _SETP]
+COLOR_TAGS = ['-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-color_range', 'tv']
+
 def load_story(path):
     path = os.path.abspath(path)
     if not os.path.exists(path): sys.exit(f'story not found: {path}')
@@ -83,7 +89,7 @@ def render_video(story_path, out_dir, preview=False, watermark=None, wm_size=110
     nfr = int(round(st.DUR * FPS)); w, h = int(W * sc), int(H * sc)
     cmd = ['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{w}x{h}', '-r', str(FPS), '-i', '-']
     if wav2: cmd += ['-i', wav2]
-    cmd += ['-c:v', 'libx264', '-preset', 'veryfast' if preview else 'slow', '-crf', '24' if preview else '16', '-pix_fmt', 'yuv420p']
+    cmd += COLOR_VF + ['-c:v', 'libx264', '-preset', 'veryfast' if preview else 'slow', '-crf', '24' if preview else '16', '-pix_fmt', 'yuv420p'] + COLOR_TAGS
     if wav2: cmd += ['-c:a', 'aac', '-b:a', '256k', '-ar', '48000', '-shortest']
     cmd += ['-movflags', '+faststart', out]
     ff = subprocess.Popen(cmd, stdin=subprocess.PIPE); t0 = time.time()
@@ -99,7 +105,7 @@ def render_video(story_path, out_dir, preview=False, watermark=None, wm_size=110
     log(f'rendered {out} ({nfr} frames, {time.time() - t0:.0f}s)')
     if social and not preview:
         x = os.path.join(out_dir, name + '_x.mp4')
-        subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', out, '-c:v', 'libx264', '-profile:v', 'high', '-level', '4.1', '-preset', 'slow', '-crf', '19',
-                        '-maxrate', '12M', '-bufsize', '20M', '-pix_fmt', 'yuv420p', '-r', '30', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-movflags', '+faststart', x], check=True)
+        subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', out, '-vf', 'format=yuv420p,' + _SETP, '-c:v', 'libx264', '-profile:v', 'high', '-level', '4.1', '-preset', 'slow', '-crf', '19',
+                        '-maxrate', '12M', '-bufsize', '20M', '-pix_fmt', 'yuv420p', *COLOR_TAGS, '-r', '30', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-movflags', '+faststart', x], check=True)
         log(f'rendered {x} (social export)')
     return out
