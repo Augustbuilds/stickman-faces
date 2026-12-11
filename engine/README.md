@@ -21,7 +21,7 @@ A small Python + [Skia](https://skia.org) renderer for **vertical (1080x1920, 30
 You need **Python 3.11+** (tested on 3.13) and **ffmpeg** (with `ffprobe`) on your PATH. ffmpeg is required: it encodes the video, decodes your music and masters the audio.
 
 ```bash
-git clone https://github.com/Augustian24/stickman-faces.git && cd stickman-faces/engine
+git clone https://github.com/Augustbuilds/stickman-faces.git && cd stickman-faces/engine
 python3 -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 ffmpeg -version                                          # must work

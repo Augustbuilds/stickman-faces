@@ -40,7 +40,7 @@ Vertical stick-figure shorts with a recurring office cast, expressive faces and 
 | `python -m stickman qa renders/missed_calls.mp4` | Loudness, true peak, first frame and final hold |
 | `python -m stickman cast-sheet` | The character sheet |
 
-To render any example to a video on your own machine, use [innocrafted-render](https://github.com/Augustian24/innocrafted-render): `node render.mjs ../stickman-faces --list`.
+To render any example to a video on your own machine, use [innocrafted-render](https://github.com/Augustbuilds/innocrafted-render): `node render.mjs ../stickman-faces --list`.
 
 ## Use the skill
 
