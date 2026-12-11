@@ -1,0 +1,23 @@
+{
+  "brand": "innocrafted codes",
+  "author": "August",
+  "flavour": "Stickman Faces",
+  "title": "Office Lunch Time",
+  "prompt": {
+    "format": "Vertical 1080x1920 stick-figure short, 30 fps, about 31 seconds, no voice",
+    "scene": "A night-time standup that will not end. Mr. Gilt, in sunglasses, keeps adding arrows to a crowded whiteboard. Barley sips coffee with his eyes half shut, Zip dozes off, and Urvi doodles a little stick figure in her notebook. Pip has an idea: he slips a yellow sticky note onto the board that reads 'We're all good. Lunch?' Mr. Gilt reads it, pauses and calls it. Urvi rushes to the microwave, Barley's eyes turn to stars at the coffee machine, and the office finally breathes.",
+    "cast": "Pip, the hero with the only beating heart; Mr. Gilt, the boss in sunglasses; Barley, Zip and Urvi on the team",
+    "drawing": "white stick figures with expressive faces on a dark night-office set with city windows, a whiteboard, desks and a coffee machine; faces carry the acting; a close-up of the sticky note in a handwritten font",
+    "palette": "night blues and violets, warm white #F2F0EB figures, wood-brown desks, sticky-note yellow, amber accents #FFB547, heart red #FF2D4B",
+    "motion": "anticipation before every move, each character on their own rhythm, a push-in on Pip's idea and the note, a quick cut to the payoff at the coffee machine",
+    "captions": "top captions in white with one amber key word: 'The standup that never ends.' with 'never' in amber, 'Pip has an idea.' with 'idea' in amber, 'Standup, done.' with 'done' in amber; ending in a bold serif: 'Meetings end. Lunch begins.' with 'begins.' in amber, held for two seconds",
+    "sound": "sound-effect led (marker squeaks, a soft snore, a sticky-note slap, the microwave hum and ding) over light music, mastered to -16 LUFS",
+    "avoid": [
+      "dialogue or voice-over",
+      "numbers or amounts on screen",
+      "fade to black at the end",
+      "identical synced loops",
+      "stock stretched stick poses"
+    ]
+  }
+}

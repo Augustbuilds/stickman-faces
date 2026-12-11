@@ -33,6 +33,10 @@
         "run": "python -m stickman render stories/build_machine_v2b.py --out renders/",
         "output": "renders/build_machine_v2b.mp4"
       }
+    },
+    {
+      "id": "office-lunch-time",
+      "note": "A standup that never ends, until Pip's sticky note asks the only question that matters: lunch?"
     }
   ]
 }
