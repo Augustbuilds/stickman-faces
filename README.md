@@ -53,7 +53,7 @@ and replace the title and scene with your idea.
 |---|---|---|---|
 | Missed Calls | [missed-calls.json](examples/missed-calls/missed-calls.json) | [missed_calls.py](engine/stories/missed_calls.py) | [video](examples/missed-calls/preview.mp4) |
 | Build the Machine | [build-the-machine.json](examples/build-the-machine/build-the-machine.json) | [build_machine_v2b.py](engine/stories/build_machine_v2b.py) | [video](examples/build-the-machine/preview.mp4) |
-| Office Lunch Time | [office-lunch-time.json](examples/office-lunch-time/office-lunch-time.json) | Not published yet | [video](examples/office-lunch-time/preview.mp4) |
+| Office Lunch Time | [office-lunch-time.json](examples/office-lunch-time/office-lunch-time.json) | [story_standup_v4.py](examples/office-lunch-time/source/README.md) (reference) | [video](examples/office-lunch-time/preview.mp4) |
 
 ## The renderer
 
