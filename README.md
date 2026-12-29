@@ -30,6 +30,9 @@ Vertical stick-figure shorts with a recurring office cast, expressive faces and 
 | Sound effects | Synthesised in code | MIT |
 | Music and extra sound effects | Not included. Add your own to `assets/music` and `assets/sfx` | Yours |
 
+The code and the Office Cast are yours to use, including in paid work. The Stickman Crafted name, character and films are
+separate and aren't part of this repository. See [BRAND.md](BRAND.md).
+
 ## Controls
 
 | Command (inside `engine/`) | What it does |
@@ -54,6 +57,15 @@ and replace the title and scene with your idea.
 | Missed Calls | [missed-calls.json](examples/missed-calls/missed-calls.json) | [missed_calls.py](engine/stories/missed_calls.py) | [video](examples/missed-calls/preview.mp4) |
 | Build the Machine | [build-the-machine.json](examples/build-the-machine/build-the-machine.json) | [build_machine_v2b.py](engine/stories/build_machine_v2b.py) | [video](examples/build-the-machine/preview.mp4) |
 | Office Lunch Time | [office-lunch-time.json](examples/office-lunch-time/office-lunch-time.json) | [story_standup_v4.py](examples/office-lunch-time/source/README.md) (reference) | [video](examples/office-lunch-time/preview.mp4) |
+
+## Make your own short
+
+1. Set up the renderer with the commands under [The renderer](#the-renderer).
+2. Copy [`engine/stories/_template.py`](engine/stories/_template.py) and rename it.
+3. Change the timeline, the scene and the captions to tell your story.
+4. Render a fast check with `--preview`, then render it in full.
+
+Not a coder? Give this repository's link and your story idea to an AI assistant that can run code.
 
 ## The renderer
 
